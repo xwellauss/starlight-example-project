@@ -1,4 +1,4 @@
-#include "main_scene.h"
+#include "empty.h"
 
 #include <starlight/utils/logger.h>
 
@@ -34,4 +34,4 @@ static void destroy()
 {
 }
 
-Scene main_scene = {.scene_name="MainScene", .init=init, .destroy=destroy, .activate=activate, .deactivate=deactivate, .update=update, .render=render, .build_ui=build_ui, .process_input=process_input};
+Scene scene_empty = {.scene_name="SceneEmpty", .init=init, .destroy=destroy, .activate=activate, .deactivate=deactivate, .update=update, .render=render, .build_ui=build_ui, .process_input=process_input};

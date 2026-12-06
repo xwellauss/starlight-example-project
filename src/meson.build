@@ -2,7 +2,8 @@ starlight_example_inc = include_directories('.')
 
 starlight_example_src = files(
   'main.c',
-  'main_scene.c',
+  'scenes/menu.c',
+  'scenes/empty.c',
 )
 
 starlight_example_c_args = []
