@@ -7,7 +7,7 @@
 #include "scenes/menu.h"
 #include "scenes/empty.h"
 
-void sandbox_scenes()
+void register_scenes()
 {
 	scene_manager_register_scene(&scene_menu);
 	scene_manager_register_scene(&scene_empty);
